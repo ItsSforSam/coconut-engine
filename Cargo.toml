@@ -1,5 +1,10 @@
 [workspace]
-members = ["crates/coconut-core", "crates/coconut-driver", "crates/coconut-driver-impl"]
+members = [
+    "crates/coconut-core",
+    "crates/coconut-driver",
+    "crates/coconut-driver-impl",
+    "crates/coconut-input"
+    , "crates/coconut-windowing"]
 resolver = "3"
 
 [workspace.lints]
@@ -8,3 +13,8 @@ resolver = "3"
 version = "0.0.0"
 license = "MIT OR Apache-2.0"
 edition = "2024"
+
+[workspace.dependencies]
+nix  = "0.30.1" # Unix-like systems only
+libc = "0.2.179"
+log  = "0.4.29"

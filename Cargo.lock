@@ -16,3 +16,11 @@ dependencies = [
 [[package]]
 name = "coconut-driver-impl"
 version = "0.0.0"
+
+[[package]]
+name = "coconut-input"
+version = "0.0.0"
+
+[[package]]
+name = "coconut-windowing"
+version = "0.0.0"
