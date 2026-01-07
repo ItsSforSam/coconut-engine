@@ -1,0 +1,10 @@
+[workspace]
+members = ["crates/coconut-core", "crates/coconut-driver", "crates/coconut-driver-impl"]
+resolver = "3"
+
+[workspace.lints]
+
+[workspace.package]
+version = "0.0.0"
+license = "MIT OR Apache-2.0"
+edition = "2024"

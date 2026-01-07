@@ -1,0 +1,10 @@
+[package]
+name = "coconut-driver"
+version = "0.0.0"
+license.workspace = true
+edition.workspace = true
+
+[dependencies]
+coconut-driver-impl = {path = "../coconut-driver-impl"}
+[lints]
+workspace = true
